@@ -207,3 +207,10 @@ build systems.
 > DMD does memory allocation in a bit of a sneaky way. Since compilers
 > are short-lived programs, and speed is of the essence, DMD just
 > mallocs away, and never frees.
+
+---
+
+## 保存价值与利用方案（元枢体系收编备注）
+
+- **保存价值**：12025★ 的高星仓库，千行级 C 编译器，编译原理教学素材，教学线可用。上游已实质停更，属高价值无人接盘仓库；许可 MIT，档位「纯引用」。
+- **利用方案**：按「纯引用」档位归档；元枢体系按需参照其设计与实现，后续可结合业务线做深读或适配。
